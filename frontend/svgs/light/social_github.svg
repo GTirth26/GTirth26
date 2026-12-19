@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="205" height="48" viewBox="0 0 205 48" role="img" aria-label="GitHub">
+  <rect x="0.5" y="0.5" width="204" height="47" rx="10" fill="#f8fafc" stroke="#d0d7de" />
+  <rect x="16" y="17" width="14" height="14" rx="3" fill="#dc2626" />
+  <text x="40" y="29" fill="#1f2328" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="13" font-weight="700">GitHub</text>
+  <text x="189" y="28" text-anchor="end" fill="#59636e" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11">@GTirth26</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="424" height="152" viewBox="0 0 424 152" role="img" aria-label="Project EstateX">
+  
+    <style>
+      .sq {
+        opacity: 0;
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: sqBuild 10.0s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      }
+      @keyframes sqBuild {
+        0% { opacity: 0; transform: scale(0.35); }
+        8% { opacity: 1; transform: scale(1); }
+        80% { opacity: 1; transform: scale(1); }
+        90% { opacity: 0; transform: scale(0.4); }
+        100% { opacity: 0; transform: scale(0.35); }
+      }
+      .rowFade {
+        opacity: 0;
+        animation: rowIn 10.0s ease-out infinite;
+      }
+      @keyframes rowIn {
+        0% { opacity: 0; transform: translateX(-6px); }
+        8% { opacity: 1; transform: translateX(0); }
+        80% { opacity: 1; transform: translateX(0); }
+        90% { opacity: 0; transform: translateX(4px); }
+        100% { opacity: 0; transform: translateX(-6px); }
+      }
+      .pulseDot {
+        animation: dotGlow 2.4s ease-in-out infinite;
+      }
+      @keyframes dotGlow {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+    </style>
+    
+  <rect x="0.5" y="0.5" width="423" height="151" rx="12" fill="#11161f" stroke="#232b38" />
+  <rect class="sq" x="22" y="21" width="11" height="11" rx="2.5" fill="#ff3b47" style="animation-delay:0.15s" />
+  <text x="41" y="31" fill="#e6edf3" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="14" font-weight="700">EstateX</text>
+  <rect x="108" y="17" width="48" height="19" rx="9" fill="#0b0f17" stroke="#232b38" />
+  <text x="132" y="30" text-anchor="middle" fill="#6e7681" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="10">Public</text>
+  <rect class="sq" x="342" y="22" width="10" height="10" rx="2" fill="#5c131d" style="animation-delay:0.15s" /><rect class="sq" x="356" y="22" width="10" height="10" rx="2" fill="#9e1c2b" style="animation-delay:0.27s" /><rect class="sq" x="370" y="22" width="10" height="10" rx="2" fill="#d92638" style="animation-delay:0.39s" /><rect class="sq" x="384" y="22" width="10" height="10" rx="2" fill="#ff3b47" style="animation-delay:0.51s" />
+  <text x="22" y="66" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">AI-powered real estate platform with smart</text><text x="22" y="85" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">search, valuations &amp; hardened auth.</text>
+  <rect x="22" y="108" width="56" height="24" rx="6" fill="#1a1015" stroke="#5c131d" /><text x="49.8" y="124" text-anchor="middle" fill="#ff6b74" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11">React</text><rect x="85.5" y="108" width="70" height="24" rx="6" fill="#1a1015" stroke="#5c131d" /><text x="120.8" y="124" text-anchor="middle" fill="#ff6b74" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11">Node.js</text><rect x="164.0" y="108" width="70" height="24" rx="6" fill="#1a1015" stroke="#5c131d" /><text x="199.2" y="124" text-anchor="middle" fill="#ff6b74" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11">Express</text>
+</svg>

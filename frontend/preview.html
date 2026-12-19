@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <title>GTirth26 — Animated GitHub Profile Preview</title>
+  <style>
+    :root { --bg: #0d1117; --btn: #161b22; --border: #30363d; --text: #e6edf3; }
+    body.light { --bg: #ffffff; --btn: #f6f8fa; --border: #d0d7de; --text: #1f2328; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 24px 16px 48px; background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, sans-serif; transition: background 0.25s; }
+    .wrap { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; }
+    button { background: var(--btn); color: var(--text); border: 1px solid var(--border); padding: 8px 14px; border-radius: 8px; cursor: pointer; font-weight: 600; }
+    .grid2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    img { width: 100%; height: auto; display: block; }
+    @media (max-width: 640px) { .grid2 { grid-template-columns: 1fr; } .grid4 { grid-template-columns: repeat(2, 1fr); } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <strong>GTirth26 — GitHub Profile SVG Preview</strong>
+      <button onclick="toggleTheme()">Switch Light / Dark Mode</button>
+    </div>
+    <img data-card="hero.svg" alt="Hero" />
+    <img data-card="about.svg" alt="About" />
+    <img data-card="stack.svg" alt="Stack" />
+    <img data-card="stats_langs.svg" alt="Stats & Languages" />
+    <img data-card="streak.svg" alt="Streak" />
+    <img data-card="projects_header.svg" alt="Projects Header" />
+    <div class="grid2">
+      <a href="https://github.com/GTirth26/EstateX" target="_blank" rel="noopener"><img data-card="project_1.svg" alt="EstateX" /></a>
+      <a href="https://gtirth26.github.io/portfolio/" target="_blank" rel="noopener"><img data-card="project_2.svg" alt="portfolio" /></a>
+      <a href="https://gtirth26.github.io/ultron-orb-ui/" target="_blank" rel="noopener"><img data-card="project_3.svg" alt="ultron-orb-ui" /></a>
+      <a href="https://gtirth26.github.io/hospital-project/" target="_blank" rel="noopener"><img data-card="project_4.svg" alt="hospital-project" /></a>
+    </div>
+    <div class="grid4">
+      <a href="https://github.com/GTirth26" target="_blank" rel="noopener"><img data-card="social_github.svg" alt="GitHub" /></a>
+      <a href="https://gtirth26.github.io/portfolio/" target="_blank" rel="noopener"><img data-card="social_portfolio.svg" alt="Portfolio" /></a>
+      <a href="https://www.linkedin.com/in/tirth-gandhi-654676324/" target="_blank" rel="noopener"><img data-card="social_linkedin.svg" alt="LinkedIn" /></a>
+      <a href="mailto:tirthgandhi154@gmail.com"><img data-card="social_email.svg" alt="Email" /></a>
+    </div>
+    <img data-card="footer.svg" alt="Footer" />
+  </div>
+  <script>
+    let mode = 'dark';
+    function render() {
+      document.body.classList.toggle('light', mode === 'light');
+      document.querySelectorAll('img[data-card]').forEach(el => {
+        el.src = `./svgs/${mode}/${el.getAttribute('data-card')}`;
+      });
+    }
+    function toggleTheme() { mode = mode === 'dark' ? 'light' : 'dark'; render(); }
+    render();
+  </script>
+</body>
+</html>
