@@ -46,70 +46,11 @@
   <img src="./frontend/svgs/dark/projects_header.svg" alt="Pinned Projects Header" width="100%" />
 </picture>
 
-<p align="center">
-  <a href="https://github.com/GTirth26/EstateX">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./frontend/svgs/dark/project_1.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./frontend/svgs/light/project_1.svg" />
-      <img src="./frontend/svgs/dark/project_1.svg" alt="EstateX" width="49%" />
-    </picture>
-  </a>
-  <a href="https://gtirth26.github.io/portfolio/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./frontend/svgs/dark/project_2.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./frontend/svgs/light/project_2.svg" />
-      <img src="./frontend/svgs/dark/project_2.svg" alt="portfolio" width="49%" />
-    </picture>
-  </a>
-</p>
+<p align="center"><a href="https://github.com/GTirth26/EstateX"><picture><source media="(prefers-color-scheme: dark)" srcset="./frontend/svgs/dark/project_1.svg" /><source media="(prefers-color-scheme: light)" srcset="./frontend/svgs/light/project_1.svg" /><img src="./frontend/svgs/dark/project_1.svg" alt="EstateX" width="49.4%" /></picture></a>&nbsp;<a href="https://gtirth26.github.io/portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="./frontend/svgs/dark/project_2.svg" /><source media="(prefers-color-scheme: light)" srcset="./frontend/svgs/light/project_2.svg" /><img src="./frontend/svgs/dark/project_2.svg" alt="portfolio" width="49.4%" /></picture></a></p>
 
-<p align="center">
-  <a href="https://gtirth26.github.io/ultron-orb-ui/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./frontend/svgs/dark/project_3.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./frontend/svgs/light/project_3.svg" />
-      <img src="./frontend/svgs/dark/project_3.svg" alt="ultron-orb-ui" width="49%" />
-    </picture>
-  </a>
-  <a href="https://gtirth26.github.io/hospital-project/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./frontend/svgs/dark/project_4.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./frontend/svgs/light/project_4.svg" />
-      <img src="./frontend/svgs/dark/project_4.svg" alt="hospital-project" width="49%" />
-    </picture>
-  </a>
-</p>
+<p align="center"><a href="https://gtirth26.github.io/ultron-orb-ui/"><picture><source media="(prefers-color-scheme: dark)" srcset="./frontend/svgs/dark/project_3.svg" /><source media="(prefers-color-scheme: light)" srcset="./frontend/svgs/light/project_3.svg" /><img src="./frontend/svgs/dark/project_3.svg" alt="ultron-orb-ui" width="49.4%" /></picture></a>&nbsp;<a href="https://gtirth26.github.io/hospital-project/"><picture><source media="(prefers-color-scheme: dark)" srcset="./frontend/svgs/dark/project_4.svg" /><source media="(prefers-color-scheme: light)" srcset="./frontend/svgs/light/project_4.svg" /><img src="./frontend/svgs/dark/project_4.svg" alt="hospital-project" width="49.4%" /></picture></a></p>
 
-<p align="center">
-  <a href="https://github.com/GTirth26">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./frontend/svgs/dark/social_github.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./frontend/svgs/light/social_github.svg" />
-      <img src="./frontend/svgs/dark/social_github.svg" alt="GitHub" width="24%" />
-    </picture>
-  </a>
-  <a href="https://gtirth26.github.io/portfolio/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./frontend/svgs/dark/social_portfolio.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./frontend/svgs/light/social_portfolio.svg" />
-      <img src="./frontend/svgs/dark/social_portfolio.svg" alt="Portfolio" width="24%" />
-    </picture>
-  </a>
-  <a href="https://www.linkedin.com/in/tirth-gandhi-654676324/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./frontend/svgs/dark/social_linkedin.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./frontend/svgs/light/social_linkedin.svg" />
-      <img src="./frontend/svgs/dark/social_linkedin.svg" alt="LinkedIn" width="24%" />
-    </picture>
-  </a>
-  <a href="mailto:tirthgandhi154@gmail.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./frontend/svgs/dark/social_email.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./frontend/svgs/light/social_email.svg" />
-      <img src="./frontend/svgs/dark/social_email.svg" alt="Email" width="24%" />
-    </picture>
-  </a>
-</p>
+<p align="center"><a href="https://github.com/GTirth26"><picture><source media="(prefers-color-scheme: dark)" srcset="./frontend/svgs/dark/social_github.svg" /><source media="(prefers-color-scheme: light)" srcset="./frontend/svgs/light/social_github.svg" /><img src="./frontend/svgs/dark/social_github.svg" alt="GitHub" width="24.2%" /></picture></a>&nbsp;<a href="https://gtirth26.github.io/portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="./frontend/svgs/dark/social_portfolio.svg" /><source media="(prefers-color-scheme: light)" srcset="./frontend/svgs/light/social_portfolio.svg" /><img src="./frontend/svgs/dark/social_portfolio.svg" alt="Portfolio" width="24.2%" /></picture></a>&nbsp;<a href="https://www.linkedin.com/in/tirth-gandhi-654676324/"><picture><source media="(prefers-color-scheme: dark)" srcset="./frontend/svgs/dark/social_linkedin.svg" /><source media="(prefers-color-scheme: light)" srcset="./frontend/svgs/light/social_linkedin.svg" /><img src="./frontend/svgs/dark/social_linkedin.svg" alt="LinkedIn" width="24.2%" /></picture></a>&nbsp;<a href="mailto:tirthgandhi154@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./frontend/svgs/dark/social_email.svg" /><source media="(prefers-color-scheme: light)" srcset="./frontend/svgs/light/social_email.svg" /><img src="./frontend/svgs/dark/social_email.svg" alt="Email" width="24.2%" /></picture></a></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./frontend/svgs/dark/footer.svg" />
