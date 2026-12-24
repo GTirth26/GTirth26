@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 176" width="920" height="176" role="img" aria-label="Capability panels for Software Engineering and Cybersecurity VAPT">
+  <!-- Left Panel: Software Engineering -->
+  <rect x="1" y="1" width="448" height="174" rx="12" fill="#091020" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1.2"/>
+  <rect x="1" y="1" width="448" height="3.5" rx="1.75" fill="#38BDF8"/>
+  <text x="26" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#38BDF8" letter-spacing="1.2">SOFTWARE ENGINEERING</text>
+  <text x="26" y="60" font-family="Segoe UI, Inter, sans-serif" font-size="19" font-weight="700" fill="#F8FAFC">Full-Stack &amp; API Development</text>
+  <g font-family="Segoe UI, Inter, sans-serif" font-size="12.5" fill="#CBD5E1">
+    <text x="26" y="88">• React 19, Next.js 16, TypeScript &amp; Tailwind CSS</text>
+    <text x="26" y="110">• Node.js (Express / Fastify), PHP 8.2 / Laravel 12, FastAPI</text>
+    <text x="26" y="132">• PostgreSQL (pgvector), MongoDB, MySQL &amp; Redis / BullMQ</text>
+  </g>
+  <text x="26" y="158" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#94A3B8">Target: Full-Stack · Backend · Web · AI App Developer</text>
+
+  <!-- Right Panel: Cybersecurity & VAPT -->
+  <rect x="471" y="1" width="448" height="174" rx="12" fill="#0E0B1E" stroke="#A78BFA" stroke-opacity="0.42" stroke-width="1.2"/>
+  <rect x="471" y="1" width="448" height="3.5" rx="1.75" fill="#A78BFA"/>
+  <text x="496" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#A78BFA" letter-spacing="1.2">CYBERSECURITY &amp; APPSEC</text>
+  <text x="496" y="60" font-family="Segoe UI, Inter, sans-serif" font-size="19" font-weight="700" fill="#F8FAFC">VAPT &amp; Secure Engineering</text>
+  <g font-family="Segoe UI, Inter, sans-serif" font-size="12.5" fill="#CBD5E1">
+    <text x="496" y="88">• Authorized OWASP Top 10 &amp; OpenAPI BOLA/BFLA checks</text>
+    <text x="496" y="110">• SSRF IP-pinning, shell=False hygiene &amp; CVSS v3.1 scoring</text>
+    <text x="496" y="132">• AES-256-GCM, Argon2id/bcrypt, Helmet CSP/HSTS &amp; CORS</text>
+  </g>
+  <text x="496" y="158" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#94A3B8">Target: Junior VAPT · AppSec Trainee · Security Engineer</text>
+</svg>

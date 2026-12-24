@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 68" width="920" height="68" role="img" aria-label="GTIRTH26 closing bar">
+  <defs>
+    <linearGradient id="fLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="65%" stop-color="#A78BFA" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="920" height="68" rx="10" fill="#080D18"/>
+  <rect x="0" y="0" width="920" height="1.5" fill="url(#fLine)"/>
+  <text x="460" y="31" text-anchor="middle" font-family="Segoe UI, Inter, sans-serif" font-size="13.5" font-weight="600" fill="#F8FAFC">GTIRTH26  |  Software Engineering × Application Security</text>
+  <text x="460" y="51" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#94A3B8">Gujarat, India  ·  Authorized lab testing only  ·  Verified source code &amp; honest limitations</text>
+</svg>
